@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Meta tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Links tag -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+    
+    <!-- Title tag -->
+    <title>Lista de compras</title>
+    
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="Assets/icons/logo.svg" alt="Logo do quicklist">
+            <p>quicklist</p>
+        </header>
+
+        <main>
+            <a href="#"><img src="Assets/icons/arrow-left.svg" alt="Voltar"></a>
+            <h1>Compras da semana</h1>
+
+            <form>
+                <input type="text" class="add-item" name="add-item" id="add-item" placeholder="Adicione um novo item"
+                required>
+                <button type="submit" class="button">Adicionar item</button>
+            </form>
+
+            <form id="itens-list">
+            </form>
+
+            <div id="delete-alert">
+                <img src="Assets/icons/alert-icon.svg" alt="Sinal de alerta">
+                <p>O item foi removido da lista</p>
+                <button type="button" onclick="hiddenAlert()"><img src="Assets/icons/X.svg" alt=""></button>
+            </div>
+        </main>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
